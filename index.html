@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiachen Guo | Multimodal Agents &amp; Memory</title>
+  <meta name="description" content="Jiachen Guo is a master's student at Tianjin University working on multimodal agents, agent memory, and reliable tool use. First author of LocalAgent, NeurIPS 2026.">
+  <meta name="theme-color" content="#174c3d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./" aria-label="Jiachen Guo home"><span class="monogram">JG</span> Jiachen Guo</a>
+    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="language" href="zh.html" lang="zh-CN">中文 ↗</a></nav>
+  </header>
+
+  <main id="main" class="wrap layout">
+    <aside class="profile" aria-label="Profile">
+      <img class="portrait" src="assets/jiachen-guo.jpg" width="190" height="240" alt="Portrait of Jiachen Guo">
+      <p class="eyebrow">RESEARCH &amp; ENGINEERING</p>
+      <h1>Jiachen Guo <span lang="zh-CN">郭家辰</span></h1>
+      <p class="role">Master's student<br><strong>Tianjin University</strong></p>
+      <p class="profile-intro">Building multimodal agents that reason with evidence and learn from experience.</p>
+      <div class="profile-links"><a href="mailto:gjiachen2023@126.com">Email <span>↗</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+      <p class="availability"><span class="status-dot"></span> Open to research &amp;<br>engineering opportunities</p>
+      <div class="side-note">Based in China<br>At NeurIPS 2026 · Sydney</div>
+    </aside>
+
+    <div class="main-content">
+      <section class="intro" aria-labelledby="about-title">
+        <div class="section-kicker"><span>01 / ABOUT</span><span class="pill">NeurIPS 2026 author</span></div>
+        <h2 id="about-title">Multimodal reasoning.<br>Memory. Reliable agents.</h2>
+        <p class="lead">I am a master's student at <strong>Tianjin University</strong>. My research spans multimodal model post-training, collaborative agent frameworks, agent memory, and harness engineering.</p>
+        <p>I conduct joint research with the CASIA-MAIS-AJ team at the Institute of Automation, Chinese Academy of Sciences, and work as a research assistant at the School of Software Technology, Zhejiang University. I am also a member of the VIMA Group.</p>
+        <div class="tags" aria-label="Research interests"><span>Multimodal models</span><span>Agent memory</span><span>Tool-use RL</span><span>Coding agents</span><span>Harness engineering</span></div>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="section-kicker"><span>02 / SELECTED RESEARCH</span></div>
+        <h2 id="research-title" class="section-title">From local evidence to better decisions.</h2>
+        <article class="featured-paper">
+          <div class="paper-label"><span class="venue">NeurIPS 2026 · Poster</span><span>First author</span></div>
+          <h3>LocalAgent</h3>
+          <p class="paper-subtitle">Collaborative Agentic Verification for Fine-Grained Instance-Level Consistency</p>
+          <p>Do two images show the exact same physical object? LocalAgent combines a generalist multimodal model with specialist verifiers: the model identifies suspicious regions, the tools check local appearance and geometry, and structured evidence informs the final decision.</p>
+          <div class="paper-metrics"><div><strong>80.70<span>%</span></strong><small>Mean accuracy</small></div><div><strong>+4.9<span> pp</span></strong><small>Over strongest CoT-RFT baseline</small></div><div><strong>12.13<span>%</span></strong><small>Samples using a verifier</small></div></div>
+          <figure><img src="assets/localagent-framework.png" width="1600" height="650" loading="lazy" alt="LocalAgent framework: a multimodal model collaborates with local appearance and geometric verification tools."><figcaption>Global reasoning, targeted local verification, and evidence-based decisions.</figcaption></figure>
+          <div class="action-links"><a href="https://neurips.cc/virtual/2026/poster/149786" target="_blank" rel="noopener noreferrer">Conference paper ↗</a><a href="https://github.com/Firefly-zoo/LocalAgent-main" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+        </article>
+
+        <div class="research-list">
+          <article class="research-item"><span class="item-category">RECOMMENDATION</span><h3>From Feature Interaction to Feature Transport: A Unified Block for Scalable Recommendation Models</h3><p>KDD 2026 Workshop · Oral · Second author</p></article>
+          <article class="research-item"><span class="item-category">PROGRAM REPAIR</span><h3>AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</h3><p>First author · Research project in collaboration with Tencent</p></article>
+        </div>
+        <details class="ongoing"><summary>Ongoing research &amp; manuscripts under review <span>+</span></summary><ul><li><strong>MARS:</strong> Multi-Evidence Adaptive Search for Repository-Level Program Repair <small>ICLR 2027 submission · First author</small></li><li><strong>Per-Sample or Not:</strong> A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection <small>ICLR 2027 submission · First author</small></li><li><strong>Residual Experience Memory for Tool-Using Multimodal Agents</strong><small>AAAI 2027 submission · First author</small></li><li><strong>ECRA:</strong> Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning <small>IEEE TIDC submission · Student first author</small></li></ul><p class="fine-print">These manuscripts are under review; the venues listed here are submission venues, not acceptances.</p></details>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-kicker"><span>03 / EXPERIENCE</span></div>
+        <h2 id="experience-title" class="section-title">Research grounded in working systems.</h2>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>Tencent <span>· Agent R&amp;D Intern</span></h3><p>Code knowledge graphs and hybrid semantic indexing for repository-scale memory. Task-aware retrieval, evidence tracking, context compression, and experience-to-skill self-improvement.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>清醒异构 / Qubex <span>· Technical Director</span></h3><p>Technical architecture for enterprise AI agents, with a focus on hierarchical memory, permission-aware retrieval, dynamic context injection, and multi-role collaboration.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">RESEARCH</div><div><h3>Zhejiang University <span>· Research Assistant</span></h3><p>Memory and recursive self-improvement for coding agents; member of the VIMA Group.</p></div></article>
+        <div class="project-grid"><article><span class="item-category">DOMAIN REASONING</span><h3>Power-grid fault diagnosis</h3><p>Case-based RAG, domain-specific instruction tuning, and evidence-constrained reasoning for fault analysis.</p></article><article><span class="item-category">AGENTIC RETRIEVAL</span><h3>Tender document intelligence</h3><p>Document hierarchies, cross-clause reference graphs, multi-hop retrieval, and specification-to-response checking.</p></article></div>
+      </section>
+
+      <section class="section" aria-labelledby="education-title">
+        <div class="section-kicker"><span>04 / EDUCATION &amp; SKILLS</span></div>
+        <h2 id="education-title" class="section-title">Education</h2>
+        <div class="education-row"><div><h3>Tianjin University</h3><p>Master's studies · Intelligence and Pattern Recognition</p></div><span>2025 — Present</span></div>
+        <div class="education-row"><div><h3>China University of Mining and Technology</h3><p>Bachelor's degree · Artificial Intelligence</p></div><span>2021 — 2025</span></div>
+        <div class="skills"><p><strong>Agent systems</strong> Memory architecture, context management, task orchestration, agentic RAG, recursive self-improvement.</p><p><strong>Model training</strong> Multimodal post-training, SFT / RFT, LoRA, ms-swift, verl.</p><p><strong>Retrieval</strong> Knowledge graphs, Neo4j, hybrid indexing, permission-aware retrieval.</p></div>
+        <div class="honors"><span class="item-category">SELECTED HONORS</span><p>National Scholarship · 2023–2024<br>Top Prize, 18th “Challenge Cup” National Competition, “揭榜挂帅” track · 2023<br>Third Prize, National FPGA Innovation Design Competition · 2023</p></div>
+      </section>
+
+      <section id="contact" class="contact section" aria-labelledby="contact-title"><div class="section-kicker"><span>05 / GET IN TOUCH</span></div><h2 id="contact-title">Let's talk about agents.</h2><p>I welcome conversations about multimodal reasoning, agent memory, coding agents, and research or engineering opportunities.</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+    </div>
+  </main>
+  <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><span>Research, memory, and the systems in between.</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

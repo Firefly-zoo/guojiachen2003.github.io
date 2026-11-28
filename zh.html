@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>郭家辰 | 多模态智能体与记忆系统</title>
+  <meta name="description" content="郭家辰，天津大学硕士研究生，研究多模态大模型、智能体记忆与可靠工具调用。NeurIPS 2026 LocalAgent 论文第一作者。">
+  <meta name="theme-color" content="#174c3d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳转到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./" aria-label="Jiachen Guo home"><span class="monogram">JG</span> Jiachen Guo</a>
+    <nav aria-label="主导航"><a href="#research">研究</a><a href="#experience">经历</a><a href="#contact">联系</a><a class="language" href="index.html" lang="en">EN ↗</a></nav>
+  </header>
+
+  <main id="main" class="wrap layout">
+    <aside class="profile" aria-label="个人简介">
+      <img class="portrait" src="assets/jiachen-guo.jpg" width="190" height="240" alt="郭家辰的照片">
+      <p class="eyebrow">研究与工程</p>
+      <h1>郭家辰 <span lang="en">Jiachen Guo</span></h1>
+      <p class="role">硕士研究生<br><strong>天津大学</strong></p>
+      <p class="profile-intro">研究基于证据进行推理、从经验中持续学习的多模态智能体。</p>
+      <div class="profile-links"><a href="mailto:gjiachen2023@126.com">邮箱 <span>↗</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+      <p class="availability"><span class="status-dot"></span> 欢迎研究合作与<br>研发机会</p>
+      <div class="side-note">中国<br>NeurIPS 2026 · 悉尼</div>
+    </aside>
+
+    <div class="main-content">
+      <section class="intro" aria-labelledby="about-title">
+        <div class="section-kicker"><span>01 / 关于我</span><span class="pill">NeurIPS 2026 论文作者</span></div>
+        <h2 id="about-title">多模态推理。<br>记忆与可靠智能体。</h2>
+        <p class="lead">我是<strong>天津大学</strong>硕士研究生，研究方向包括多模态大模型后训练、智能体协作框架、Agent Memory 与 Harness 工程。</p>
+        <p>在中国科学院自动化研究所 CASIA-MAIS-AJ 团队开展联合培养研究；同时担任浙江大学软件技术学院研究助理，研究代码智能体的记忆与递归自改进，并为 VIMA Group 多模态智能体与大模型研究组成员。</p>
+        <div class="tags" aria-label="研究方向"><span>多模态大模型</span><span>智能体记忆</span><span>工具调用强化学习</span><span>代码智能体</span><span>Harness 工程</span></div>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="section-kicker"><span>02 / 代表性研究</span></div>
+        <h2 id="research-title" class="section-title">用局部证据支撑可靠判断。</h2>
+        <article class="featured-paper">
+          <div class="paper-label"><span class="venue">NeurIPS 2026 · 海报展示</span><span>第一作者</span></div>
+          <h3>LocalAgent</h3>
+          <p class="paper-subtitle">Collaborative Agentic Verification for Fine-Grained Instance-Level Consistency</p>
+          <p>两张图片是否呈现同一个物理实例？LocalAgent 将通用多模态大模型与专用验证工具结合：大模型定位可疑局部区域，工具检验外观一致性与几何对应关系，再将结构化证据交给大模型完成最终判断。</p>
+          <div class="paper-metrics"><div><strong>80.70<span>%</span></strong><small>平均准确率</small></div><div><strong>+4.9<span> pp</span></strong><small>较最强 CoT-RFT 基线提升</small></div><div><strong>12.13<span>%</span></strong><small>调用验证工具的样本占比</small></div></div>
+          <figure><img src="assets/localagent-framework.png" width="1600" height="650" loading="lazy" alt="LocalAgent 框架：多模态大模型与局部外观、几何验证工具协作。"><figcaption>全局推理、局部验证与基于证据的决策。</figcaption></figure>
+          <div class="action-links"><a href="https://neurips.cc/virtual/2026/poster/149786" target="_blank" rel="noopener noreferrer">会议论文 ↗</a><a href="https://github.com/Firefly-zoo/LocalAgent-main" target="_blank" rel="noopener noreferrer">开源代码 ↗</a></div>
+        </article>
+
+        <div class="research-list">
+          <article class="research-item"><span class="item-category">推荐模型</span><h3>From Feature Interaction to Feature Transport: A Unified Block for Scalable Recommendation Models</h3><p>KDD 2026 Workshop · Oral · 第二作者</p></article>
+          <article class="research-item"><span class="item-category">程序修复</span><h3>AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</h3><p>第一作者 · 腾讯合作研究项目</p></article>
+        </div>
+        <details class="ongoing"><summary>进行中的研究与在投稿件 <span>+</span></summary><ul><li><strong>MARS:</strong> Multi-Evidence Adaptive Search for Repository-Level Program Repair <small>ICLR 2027 在投 · 第一作者</small></li><li><strong>Per-Sample or Not:</strong> A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection <small>ICLR 2027 在投 · 第一作者</small></li><li><strong>Residual Experience Memory for Tool-Using Multimodal Agents</strong><small>AAAI 2027 在投 · 第一作者</small></li><li><strong>ECRA:</strong> Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning <small>IEEE TIDC 在投 · 学生第一作者</small></li></ul><p class="fine-print">以上稿件均在审稿中，所列会议或期刊为投稿目标，并非已录用。</p></details>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-kicker"><span>03 / 研究与研发经历</span></div>
+        <h2 id="experience-title" class="section-title">将研究落到实际系统中。</h2>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>腾讯 <span>· Agent 研发组实习生</span></h3><p>构建代码知识图谱与混合语义索引，支撑仓库级记忆建模；研究任务意图驱动的检索、证据链追踪、上下文压缩，以及从历史反馈中提炼经验与技能的递归自改进。</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>清醒异构 / Qubex <span>· 技术总监</span></h3><p>主导企业智能体系统的技术架构设计，重点负责分层记忆、权限感知检索、动态上下文注入与多角色协作。</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">研究助理</div><div><h3>浙江大学 <span>· 研究助理</span></h3><p>研究代码智能体的记忆与递归自改进，VIMA Group 多模态智能体与大模型研究组成员。</p></div></article>
+        <div class="project-grid"><article><span class="item-category">领域知识增强推理</span><h3>电网故障原因判别与诊断</h3><p>结合案例驱动 RAG、领域指令微调与判据约束推理，支持电网故障分析与诊断报告生成。</p></article><article><span class="item-category">智能体检索与推理</span><h3>招标文件自动检索与生成</h3><p>结合文档层级树、跨条款引用图谱、多跳检索与需求到响应的约束核验，处理复杂招标文档。</p></article></div>
+      </section>
+
+      <section class="section" aria-labelledby="education-title">
+        <div class="section-kicker"><span>04 / 教育背景与专业技能</span></div>
+        <h2 id="education-title" class="section-title">教育背景</h2>
+        <div class="education-row"><div><h3>天津大学</h3><p>硕士 · 智能与模式识别</p></div><span>2025 — 至今</span></div>
+        <div class="education-row"><div><h3>中国矿业大学</h3><p>本科 · 人工智能</p></div><span>2021 — 2025</span></div>
+        <div class="skills"><p><strong>智能体系统</strong>记忆架构、上下文管理、任务编排、Agentic RAG 与递归自改进。</p><p><strong>模型训练</strong>多模态后训练、SFT / RFT、LoRA、ms-swift、verl。</p><p><strong>检索架构</strong>知识图谱、Neo4j、混合索引与权限感知检索。</p></div>
+        <div class="honors"><span class="item-category">部分荣誉</span><p>国家奖学金 · 2023–2024<br>第十八届“挑战杯”全国竞赛“揭榜挂帅”特等奖 · 2023<br>全国大学生嵌入式芯片与系统设计竞赛 FPGA 创新设计竞赛三等奖 · 2023</p></div>
+      </section>
+
+      <section id="contact" class="contact section" aria-labelledby="contact-title"><div class="section-kicker"><span>05 / 联系我</span></div><h2 id="contact-title">交流智能体研究与工程。</h2><p>欢迎交流多模态推理、智能体记忆、代码智能体，以及相关研究合作与研发机会。</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+    </div>
+  </main>
+  <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><span>研究、记忆与智能体系统。</span><a href="#main">返回顶部 ↑</a></footer>
+</body>
+</html>
