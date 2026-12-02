@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="zh-CN" href="https://firefly-zoo.github.io/guojiachen2003.github.io/zh.html">
   <link rel="stylesheet" href="styles.css">
+  <script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +32,7 @@
       <h1>Jiachen Guo <span lang="zh-CN">郭家辰</span></h1>
       <p class="role">Master's student<br><strong>Tianjin University</strong></p>
       <p class="profile-intro">Building multimodal agents that reason with evidence and learn from experience.</p>
-      <div class="profile-links"><a href="mailto:gjiachen2023@126.com">Email <span>↗</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+      <div class="profile-links"><a href="#contact">Email <span>↓</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
       <p class="availability"><span class="status-dot"></span> Open to research &amp;<br>engineering opportunities</p>
       <div class="side-note">Based in China<br>At NeurIPS 2026 · Sydney</div>
     </aside>
@@ -191,7 +192,16 @@
         </div>
       </section>
 
-      <section id="contact" class="contact section" aria-labelledby="contact-title"><h2 id="contact-title">Let's talk about agents.</h2><p>I welcome conversations about multimodal reasoning, agent memory, coding agents, and research or engineering opportunities.</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+      <section id="contact" class="contact section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Let's talk about agents.</h2>
+        <p>I welcome conversations about multimodal reasoning, agent memory, coding agents, and research or engineering opportunities.</p>
+        <div class="contact-actions">
+          <input id="contact-address" class="contact-email" type="text" aria-label="Email address" value="gjiachen2023@126.com" readonly>
+          <button id="copy-email" type="button" data-copied="Email copied." data-manual="Email selected. Copy it manually." hidden>Copy email</button>
+          <a href="mailto:gjiachen2023@126.com">Write email</a>
+        </div>
+        <p id="copy-email-status" role="status"></p>
+      </section>
     </div>
   </main>
   <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><a href="#main">Back to top ↑</a></footer>

@@ -63,6 +63,47 @@
 }
 .honors li + li { margin-top: 8px; }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 22px;
+}
+.contact-actions .contact-email {
+  width: 14rem;
+  max-width: 100%;
+  padding: 8px 10px;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  font-family: inherit;
+  font-size: 14px;
+}
+.contact-actions button {
+  padding: 8px 12px;
+  border: 1px solid var(--green);
+  border-radius: 4px;
+  background: var(--green);
+  color: white;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.contact-actions :is(input, button):focus-visible {
+  outline: 3px solid #a0bfa0;
+  outline-offset: 3px;
+}
+.contact-actions a {
+  color: var(--green);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#copy-email-status { margin-top: 8px; }
+#copy-email-status:empty { margin-top: 0; }
+
 @media (max-width: 700px) {
   .site-header { flex-wrap: wrap; padding: 16px 0; }
   .site-header nav { flex-wrap: wrap; gap: 8px 13px; }

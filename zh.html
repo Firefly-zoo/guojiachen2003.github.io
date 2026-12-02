@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="https://firefly-zoo.github.io/guojiachen2003.github.io/">
   <link rel="stylesheet" href="styles.css">
+  <script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳转到正文</a>
@@ -31,7 +32,7 @@
       <h1>郭家辰 <span lang="en">Jiachen Guo</span></h1>
       <p class="role">硕士研究生<br><strong>天津大学</strong></p>
       <p class="profile-intro">研究基于证据进行推理、从经验中持续学习的多模态智能体。</p>
-      <div class="profile-links"><a href="mailto:gjiachen2023@126.com">邮箱 <span>↗</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
+      <div class="profile-links"><a href="#contact">邮箱 <span>↓</span></a><a href="https://github.com/Firefly-zoo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div>
       <p class="availability"><span class="status-dot"></span> 欢迎研究合作与<br>研发机会</p>
       <div class="side-note">中国<br>NeurIPS 2026 · 悉尼</div>
     </aside>
@@ -199,7 +200,16 @@
         </div>
       </section>
 
-      <section id="contact" class="contact section" aria-labelledby="contact-title"><h2 id="contact-title">交流智能体研究与工程。</h2><p>欢迎交流多模态推理、智能体记忆、代码智能体，以及相关研究合作与研发机会。</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+      <section id="contact" class="contact section" aria-labelledby="contact-title">
+        <h2 id="contact-title">交流智能体研究与工程。</h2>
+        <p>欢迎交流多模态推理、智能体记忆、代码智能体，以及相关研究合作与研发机会。</p>
+        <div class="contact-actions">
+          <input id="contact-address" class="contact-email" type="text" aria-label="邮箱地址" value="gjiachen2023@126.com" readonly>
+          <button id="copy-email" type="button" data-copied="邮箱已复制。" data-manual="邮箱已选中，请手动复制。" hidden>复制邮箱</button>
+          <a href="mailto:gjiachen2023@126.com">写邮件</a>
+        </div>
+        <p id="copy-email-status" role="status"></p>
+      </section>
     </div>
   </main>
   <footer class="wrap site-footer"><span>© 2026 郭家辰</span><a href="#main">返回顶部 ↑</a></footer>
