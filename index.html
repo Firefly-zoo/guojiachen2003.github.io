@@ -7,13 +7,21 @@
   <meta name="description" content="Jiachen Guo is a master's student at Tianjin University working on multimodal agents, agent memory, and reliable tool use. First author of LocalAgent, NeurIPS 2026.">
   <meta name="theme-color" content="#174c3d">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="https://firefly-zoo.github.io/guojiachen2003.github.io/zh.html">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="wordmark" href="./" aria-label="Jiachen Guo home"><span class="monogram">JG</span> Jiachen Guo</a>
-    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="language" href="zh.html" lang="zh-CN">中文 ↗</a></nav>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="language" href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    </nav>
   </header>
 
   <main id="main" class="wrap layout">
@@ -30,7 +38,6 @@
 
     <div class="main-content">
       <section class="intro" aria-labelledby="about-title">
-        <div class="section-kicker"><span>01 / ABOUT</span><span class="pill">NeurIPS 2026 author</span></div>
         <h2 id="about-title">Multimodal reasoning.<br>Memory. Reliable agents.</h2>
         <p class="lead">I am a master's student at <strong>Tianjin University</strong>. My research spans multimodal model post-training, collaborative agent frameworks, agent memory, and harness engineering.</p>
         <p>I conduct joint research with the CASIA-MAIS-AJ team at the Institute of Automation, Chinese Academy of Sciences, and work as a research assistant at the School of Software Technology, Zhejiang University. I am also a member of the VIMA Group.</p>
@@ -38,10 +45,9 @@
       </section>
 
       <section id="research" class="section" aria-labelledby="research-title">
-        <div class="section-kicker"><span>02 / SELECTED RESEARCH</span></div>
-        <h2 id="research-title" class="section-title">From local evidence to better decisions.</h2>
-        <article class="featured-paper">
-          <div class="paper-label"><span class="venue">NeurIPS 2026 · Poster</span><span>First author</span></div>
+        <h2 id="research-title" class="section-title">Research output</h2>
+        <article id="localagent" class="featured-paper">
+          <div class="paper-label"><span class="venue">NeurIPS 2026 · Poster</span><span>First author · CCF-A</span></div>
           <h3>LocalAgent</h3>
           <p class="paper-subtitle">Collaborative Agentic Verification for Fine-Grained Instance-Level Consistency</p>
           <p>Do two images show the exact same physical object? LocalAgent combines a generalist multimodal model with specialist verifiers: the model identifies suspicious regions, the tools check local appearance and geometry, and structured evidence informs the final decision.</p>
@@ -50,34 +56,144 @@
           <div class="action-links"><a href="https://neurips.cc/virtual/2026/poster/149786" target="_blank" rel="noopener noreferrer">Conference paper ↗</a><a href="https://github.com/Firefly-zoo/LocalAgent-main" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
         </article>
 
-        <div class="research-list">
-          <article class="research-item"><span class="item-category">RECOMMENDATION</span><h3>From Feature Interaction to Feature Transport: A Unified Block for Scalable Recommendation Models</h3><p>KDD 2026 Workshop · Oral · Second author</p></article>
-          <article class="research-item"><span class="item-category">PROGRAM REPAIR</span><h3>AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</h3><p>First author · Research project in collaboration with Tencent</p></article>
+        <div id="publications" class="research-list">
+          <h3 class="group-title">Publications and forthcoming work</h3>
+          <article id="feature-transport" class="research-item">
+            <h4>From Feature Interaction to Feature Transport - A Unified Block for Scalable Recommendation Models</h4>
+            <p>KDD 2026 Workshop · Oral · Second author · Tencent Ads first-place solution</p>
+          </article>
+          <article id="steelmaking-endpoint" class="research-item">
+            <h4>Stacked Ensemble Network with Bayesian Optimization for Predicting Endpoint Temperature and Quality Composition</h4>
+            <p>SCI / JCR Q1 · Student first author</p>
+          </article>
+          <article id="edc-tabnet" class="research-item">
+            <h4>Deep Transfer Learning EDC-Tabnet for Predicting Quality Component of BOF Steelmaking Process with Small Sampled Data</h4>
+            <p>SCI / JCR Q1 · Student first author</p>
+          </article>
+          <article id="image-tampering" class="research-item">
+            <h4>An Image Tampering Detection Network Based on Multi-View Multi-Task Supervision</h4>
+            <p class="original-title" lang="zh-CN">基于多视图多任务监督的图像篡改检测网络</p>
+            <p>Journal of Zhejiang University · EI · First author · Forthcoming</p>
+          </article>
+          <article id="bert-lstm" class="research-item">
+            <h4>BERT-LSTM Network Prediction Model based on Transformer</h4>
+            <p>CCDC 2024 (IEEE) · First author</p>
+          </article>
         </div>
-        <details class="ongoing"><summary>Ongoing research &amp; manuscripts under review <span>+</span></summary><ul><li><strong>MARS:</strong> Multi-Evidence Adaptive Search for Repository-Level Program Repair <small>ICLR 2027 submission · First author</small></li><li><strong>Per-Sample or Not:</strong> A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection <small>ICLR 2027 submission · First author</small></li><li><strong>Residual Experience Memory for Tool-Using Multimodal Agents</strong><small>AAAI 2027 submission · First author</small></li><li><strong>ECRA:</strong> Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning <small>IEEE TIDC submission · Student first author</small></li></ul><p class="fine-print">These manuscripts are under review; the venues listed here are submission venues, not acceptances.</p></details>
+        <div id="research-collaboration" class="research-list">
+          <h3 class="group-title">Research collaboration</h3>
+          <article id="adarepair-mem" class="research-item">
+            <h4>AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</h4>
+            <p>Research collaboration with Tencent · First author</p>
+          </article>
+        </div>
+        <div id="patent" class="research-list">
+          <h3 class="group-title">Invention patent</h3>
+          <article id="steelmaking-patent" class="research-item">
+            <h4>A Method for Predicting Metallurgical Process Endpoint Quality from Report Data Using a Two-Layer Stacked Ensemble Network</h4>
+            <p class="original-title" lang="zh-CN">一种基于双层堆叠集成网络针对报表数据的冶金过程终点质量预报方法</p>
+            <p>Invention patent · Student first inventor</p>
+          </article>
+        </div>
+        <details id="under-review" class="ongoing">
+          <summary><h3>Manuscripts under review <span aria-hidden="true">+</span></h3></summary>
+          <article id="mars" class="research-item">
+            <h4>MARS: Multi-Evidence Adaptive Search for Repository-Level Program Repair</h4>
+            <p>ICLR 2027 submission · Tencent collaboration · First author</p>
+          </article>
+          <article id="per-sample" class="research-item">
+            <h4>Per-Sample or Not: A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection</h4>
+            <p>ICLR 2027 submission · First author</p>
+          </article>
+          <article id="residual-memory" class="research-item">
+            <h4>Residual Experience Memory for Tool-Using Multimodal Agents</h4>
+            <p>AAAI 2027 submission · First author · CCF-A</p>
+          </article>
+          <article id="ecra" class="research-item">
+            <h4>ECRA: Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning</h4>
+            <p>IEEE TIDC submission · Student first author</p>
+          </article>
+        </details>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-title">
-        <div class="section-kicker"><span>03 / EXPERIENCE</span></div>
-        <h2 id="experience-title" class="section-title">Research grounded in working systems.</h2>
-        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>Tencent <span>· Agent R&amp;D Intern</span></h3><p>Code knowledge graphs and hybrid semantic indexing for repository-scale memory. Task-aware retrieval, evidence tracking, context compression, and experience-to-skill self-improvement.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>清醒异构 / Qubex <span>· Technical Director</span></h3><p>Technical architecture for enterprise AI agents, with a focus on hierarchical memory, permission-aware retrieval, dynamic context injection, and multi-role collaboration.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">RESEARCH</div><div><h3>Zhejiang University <span>· Research Assistant</span></h3><p>Memory and recursive self-improvement for coding agents; member of the VIMA Group.</p></div></article>
-        <div class="project-grid"><article><span class="item-category">DOMAIN REASONING</span><h3>Power-grid fault diagnosis</h3><p>Case-based RAG, domain-specific instruction tuning, and evidence-constrained reasoning for fault analysis.</p></article><article><span class="item-category">AGENTIC RETRIEVAL</span><h3>Tender document intelligence</h3><p>Document hierarchies, cross-clause reference graphs, multi-hop retrieval, and specification-to-response checking.</p></article></div>
+        <h2 id="experience-title" class="section-title">Research and engineering experience</h2>
+        <article id="tencent" class="timeline-item">
+          <time class="timeline-date" datetime="2026">2026</time>
+          <div>
+            <h3>Tencent <span>· Agent R&amp;D Intern</span></h3>
+            <p>Built code knowledge graphs and hybrid semantic indexes for engineering workflows. The system incrementally updates repository-level dependency and evolution knowledge and supports memory across tasks.</p>
+            <p>Designed task-aware memory retrieval, evidence tracking, and context compression. Developed recursive self-improvement (RSI) to distill historical feedback into reusable experiences and skills.</p>
+          </div>
+        </article>
+        <article id="qubex-role" class="timeline-item">
+          <time class="timeline-date" datetime="2026">2026</time>
+          <div>
+            <h3><span class="organization-name" lang="zh-CN">清醒异构</span> <span>· Technical Director, R&amp;D</span></h3>
+            <p>Led the design and evolution of Qubex’s technical architecture and implemented core modules for hierarchical memory, permission-aware retrieval, and dynamic context injection.</p>
+          </div>
+        </article>
+        <article id="zhejiang" class="timeline-item">
+          <span class="timeline-date">Research</span>
+          <div>
+            <h3>Zhejiang University <span>· Research Assistant</span></h3>
+            <p>Research coding-agent memory and recursive self-improvement at the School of Software Technology. Member of the VIMA Group for multimodal agents and large language models.</p>
+          </div>
+        </article>
+        <article id="casia" class="timeline-item">
+          <span class="timeline-date">Research</span>
+          <div>
+            <h3>Institute of Automation, Chinese Academy of Sciences <span>· Joint Research Training</span></h3>
+            <p>Conduct research on multimodal model post-training with the CASIA-MAIS-AJ team in Beijing.</p>
+          </div>
+        </article>
       </section>
 
-      <section class="section" aria-labelledby="education-title">
-        <div class="section-kicker"><span>04 / EDUCATION &amp; SKILLS</span></div>
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="section-title">Projects</h2>
+        <div class="project-grid">
+          <article id="qubex">
+            <h3>Qubex · AI Organization for Enterprises</h3>
+            <time datetime="2026">2026</time>
+            <p>Designed MemoryQ to connect the employee workspace with the management hub. It stores memory at the individual, team, and project levels, with role-based access control (RBAC) for on-demand context assembly.</p>
+            <p>Built multi-role context orchestration and state synchronization to keep long-running organizational workflows consistent and traceable.</p>
+          </article>
+          <article id="power-grid">
+            <h3>Power-Grid Fault Diagnosis</h3>
+            <p>Processed heterogeneous power-system waveform features and built a case-based RAG pipeline. Combined domain criteria with chain-of-thought reasoning to identify the causes of 13 common fault types and generate diagnostic reports.</p>
+            <p>Built a LoRA-based supervised fine-tuning pipeline. Used domain constraints and output validation to reduce unsupported technical terminology and improve the consistency of fault attribution.</p>
+          </article>
+          <article id="pinggao">
+            <h3>Pinggao Tender Document Retrieval and Generation</h3>
+            <p>Built a hybrid index combining a section hierarchy with a clause reference graph. Used multi-hop agentic retrieval to recover parameter tables spanning pages and surface implicit constraints.</p>
+            <p>Built a spec-to-response validation loop that extracts mandatory requirements and disqualification criteria, traces them to the original document, and detects omissions and conflicts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-title">
         <h2 id="education-title" class="section-title">Education</h2>
-        <div class="education-row"><div><h3>Tianjin University</h3><p>Master's studies · Intelligence and Pattern Recognition</p></div><span>2025 — Present</span></div>
-        <div class="education-row"><div><h3>China University of Mining and Technology</h3><p>Bachelor's degree · Artificial Intelligence</p></div><span>2021 — 2025</span></div>
-        <div class="skills"><p><strong>Agent systems</strong> Memory architecture, context management, task orchestration, agentic RAG, recursive self-improvement.</p><p><strong>Model training</strong> Multimodal post-training, SFT / RFT, LoRA, ms-swift, verl.</p><p><strong>Retrieval</strong> Knowledge graphs, Neo4j, hybrid indexing, permission-aware retrieval.</p></div>
-        <div class="honors"><span class="item-category">SELECTED HONORS</span><p>National Scholarship · 2023–2024<br>Top Prize, 18th “Challenge Cup” National Competition, “揭榜挂帅” track · 2023<br>Third Prize, National FPGA Innovation Design Competition · 2023</p></div>
+        <div class="education-row"><div><h3>Tianjin University</h3><p>Master's studies · Intelligence and Pattern Recognition</p></div><span>Sep 2025 – Present</span></div>
+        <div class="education-row"><div><h3>China University of Mining and Technology</h3><p>Bachelor's degree · Artificial Intelligence</p></div><span>Sep 2021 – Jun 2025</span></div>
+        <div class="skills" id="skills">
+          <h3 class="group-title">Technical skills</h3>
+          <p><strong>Agent harness, memory, and RSI</strong>Session and context management, hierarchical memory, permission-aware retrieval, experience and skill evolution, and task orchestration.</p>
+          <p><strong>Model training</strong>Multimodal post-training with ms-swift and verl, supervised and reinforcement fine-tuning (SFT / RFT), and domain adaptation with LoRA.</p>
+          <p><strong>Retrieval systems</strong>Knowledge graphs (Neo4j), hybrid indexing, and agentic RAG.</p>
+        </div>
+        <div class="honors" id="honors">
+          <h3 class="group-title">Honors and awards</h3>
+          <ul>
+            <li>National Scholarship (Ministry of Education) and University Outstanding Student · 2023–2024</li>
+            <li>Grand Prize, 18th National Challenge Cup, open challenge track, for “Talking Photos: Bringing Pictures to Life” · 2023</li>
+            <li>Third Prize, FPGA Innovation Design track, National College Student Embedded Chip and System Design Competition (Chinese Institute of Electronics). One of three awards at the university; top 5% · 2023</li>
+          </ul>
+        </div>
       </section>
 
-      <section id="contact" class="contact section" aria-labelledby="contact-title"><div class="section-kicker"><span>05 / GET IN TOUCH</span></div><h2 id="contact-title">Let's talk about agents.</h2><p>I welcome conversations about multimodal reasoning, agent memory, coding agents, and research or engineering opportunities.</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+      <section id="contact" class="contact section" aria-labelledby="contact-title"><h2 id="contact-title">Let's talk about agents.</h2><p>I welcome conversations about multimodal reasoning, agent memory, coding agents, and research or engineering opportunities.</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
     </div>
   </main>
-  <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><span>Research, memory, and the systems in between.</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

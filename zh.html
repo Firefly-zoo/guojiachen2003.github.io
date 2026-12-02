@@ -7,13 +7,21 @@
   <meta name="description" content="郭家辰，天津大学硕士研究生，研究多模态大模型、智能体记忆与可靠工具调用。NeurIPS 2026 LocalAgent 论文第一作者。">
   <meta name="theme-color" content="#174c3d">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="https://firefly-zoo.github.io/guojiachen2003.github.io/">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">跳转到正文</a>
   <header class="site-header wrap">
-    <a class="wordmark" href="./" aria-label="Jiachen Guo home"><span class="monogram">JG</span> Jiachen Guo</a>
-    <nav aria-label="主导航"><a href="#research">研究</a><a href="#experience">经历</a><a href="#contact">联系</a><a class="language" href="index.html" lang="en">EN ↗</a></nav>
+    <a class="wordmark" href="zh.html" aria-label="郭家辰主页"><span class="monogram">JG</span> 郭家辰</a>
+    <nav aria-label="主导航">
+      <a href="#research">研究</a>
+      <a href="#experience">经历</a>
+      <a href="#projects">项目</a>
+      <a href="#education">教育</a>
+      <a href="#contact">联系</a>
+      <a class="language" href="index.html" hreflang="en" lang="en">English</a>
+    </nav>
   </header>
 
   <main id="main" class="wrap layout">
@@ -30,7 +38,6 @@
 
     <div class="main-content">
       <section class="intro" aria-labelledby="about-title">
-        <div class="section-kicker"><span>01 / 关于我</span><span class="pill">NeurIPS 2026 论文作者</span></div>
         <h2 id="about-title">多模态推理。<br>记忆与可靠智能体。</h2>
         <p class="lead">我是<strong>天津大学</strong>硕士研究生，研究方向包括多模态大模型后训练、智能体协作框架、Agent Memory 与 Harness 工程。</p>
         <p>在中国科学院自动化研究所 CASIA-MAIS-AJ 团队开展联合培养研究；同时担任浙江大学软件技术学院研究助理，研究代码智能体的记忆与递归自改进，并为 VIMA Group 多模态智能体与大模型研究组成员。</p>
@@ -38,46 +45,163 @@
       </section>
 
       <section id="research" class="section" aria-labelledby="research-title">
-        <div class="section-kicker"><span>02 / 代表性研究</span></div>
-        <h2 id="research-title" class="section-title">用局部证据支撑可靠判断。</h2>
-        <article class="featured-paper">
-          <div class="paper-label"><span class="venue">NeurIPS 2026 · 海报展示</span><span>第一作者</span></div>
+        <h2 id="research-title" class="section-title">研究成果</h2>
+        <article id="localagent" class="featured-paper">
+          <div class="paper-label"><span class="venue">NeurIPS 2026 · 海报展示</span><span>第一作者 · CCF-A</span></div>
           <h3>LocalAgent</h3>
-          <p class="paper-subtitle">Collaborative Agentic Verification for Fine-Grained Instance-Level Consistency</p>
+          <p class="paper-subtitle">面向细粒度实例级一致性的协作式智能体验证</p>
+          <p class="original-title" lang="en">Collaborative Agentic Verification for Fine-Grained Instance-Level Consistency</p>
           <p>两张图片是否呈现同一个物理实例？LocalAgent 将通用多模态大模型与专用验证工具结合：大模型定位可疑局部区域，工具检验外观一致性与几何对应关系，再将结构化证据交给大模型完成最终判断。</p>
-          <div class="paper-metrics"><div><strong>80.70<span>%</span></strong><small>平均准确率</small></div><div><strong>+4.9<span> pp</span></strong><small>较最强 CoT-RFT 基线提升</small></div><div><strong>12.13<span>%</span></strong><small>调用验证工具的样本占比</small></div></div>
+          <div class="paper-metrics"><div><strong>80.70<span>%</span></strong><small>平均准确率</small></div><div><strong>+4.9<span> 个百分点</span></strong><small>较最强 CoT-RFT 基线提升</small></div><div><strong>12.13<span>%</span></strong><small>调用验证工具的样本占比</small></div></div>
           <figure><img src="assets/localagent-framework.png" width="1600" height="650" loading="lazy" alt="LocalAgent 框架：多模态大模型与局部外观、几何验证工具协作。"><figcaption>全局推理、局部验证与基于证据的决策。</figcaption></figure>
           <div class="action-links"><a href="https://neurips.cc/virtual/2026/poster/149786" target="_blank" rel="noopener noreferrer">会议论文 ↗</a><a href="https://github.com/Firefly-zoo/LocalAgent-main" target="_blank" rel="noopener noreferrer">开源代码 ↗</a></div>
         </article>
 
-        <div class="research-list">
-          <article class="research-item"><span class="item-category">推荐模型</span><h3>From Feature Interaction to Feature Transport: A Unified Block for Scalable Recommendation Models</h3><p>KDD 2026 Workshop · Oral · 第二作者</p></article>
-          <article class="research-item"><span class="item-category">程序修复</span><h3>AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</h3><p>第一作者 · 腾讯合作研究项目</p></article>
+        <div id="publications" class="research-list">
+          <h3 class="group-title">发表及待刊论文</h3>
+          <article id="feature-transport" class="research-item">
+            <h4>从特征交互到特征传输：面向可扩展推荐模型的统一模块</h4>
+            <p class="original-title" lang="en">From Feature Interaction to Feature Transport - A Unified Block for Scalable Recommendation Models</p>
+            <p>KDD 2026 Workshop · 口头报告 · 第二作者 · 腾讯广告冠军方案</p>
+          </article>
+          <article id="steelmaking-endpoint" class="research-item">
+            <h4>基于贝叶斯优化的堆叠集成网络：预测终点温度与质量成分</h4>
+            <p class="original-title" lang="en">Stacked Ensemble Network with Bayesian Optimization for Predicting Endpoint Temperature and Quality Composition</p>
+            <p>SCI / JCR 一区 · 学生第一作者</p>
+          </article>
+          <article id="edc-tabnet" class="research-item">
+            <h4>基于深度迁移学习 EDC-Tabnet 的转炉炼钢小样本质量成分预测</h4>
+            <p class="original-title" lang="en">Deep Transfer Learning EDC-Tabnet for Predicting Quality Component of BOF Steelmaking Process with Small Sampled Data</p>
+            <p>SCI / JCR 一区 · 学生第一作者</p>
+          </article>
+          <article id="image-tampering" class="research-item">
+            <h4>基于多视图多任务监督的图像篡改检测网络</h4>
+            <p>浙江大学学报 · EI · 第一作者 · 待刊</p>
+          </article>
+          <article id="bert-lstm" class="research-item">
+            <h4>基于 Transformer 的 BERT-LSTM 网络预测模型</h4>
+            <p class="original-title" lang="en">BERT-LSTM Network Prediction Model based on Transformer</p>
+            <p>CCDC 2024（IEEE） · 第一作者</p>
+          </article>
         </div>
-        <details class="ongoing"><summary>进行中的研究与在投稿件 <span>+</span></summary><ul><li><strong>MARS:</strong> Multi-Evidence Adaptive Search for Repository-Level Program Repair <small>ICLR 2027 在投 · 第一作者</small></li><li><strong>Per-Sample or Not:</strong> A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection <small>ICLR 2027 在投 · 第一作者</small></li><li><strong>Residual Experience Memory for Tool-Using Multimodal Agents</strong><small>AAAI 2027 在投 · 第一作者</small></li><li><strong>ECRA:</strong> Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning <small>IEEE TIDC 在投 · 学生第一作者</small></li></ul><p class="fine-print">以上稿件均在审稿中，所列会议或期刊为投稿目标，并非已录用。</p></details>
+        <div id="research-collaboration" class="research-list">
+          <h3 class="group-title">合作研究</h3>
+          <article id="adarepair-mem" class="research-item">
+            <h4>AdaRepair-Mem：面向仓库级程序修复的自适应经验编排</h4>
+            <p class="original-title" lang="en">AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair</p>
+            <p>腾讯合作项目 · 第一作者</p>
+          </article>
+        </div>
+        <div id="patent" class="research-list">
+          <h3 class="group-title">发明专利</h3>
+          <article id="steelmaking-patent" class="research-item">
+            <h4>一种基于双层堆叠集成网络针对报表数据的冶金过程终点质量预报方法</h4>
+            <p>发明专利 · 学生一作</p>
+          </article>
+        </div>
+        <details id="under-review" class="ongoing">
+          <summary><h3>在投论文 <span aria-hidden="true">+</span></h3></summary>
+          <article id="mars" class="research-item">
+            <h4>MARS：面向仓库级程序修复的多证据自适应搜索</h4>
+            <p class="original-title" lang="en">MARS: Multi-Evidence Adaptive Search for Repository-Level Program Repair</p>
+            <p>ICLR 2027 在投 · 腾讯合作项目 · 第一作者</p>
+          </article>
+          <article id="per-sample" class="research-item">
+            <h4>是否逐样本校正：AI 生成图像检测中测试时校正的粒度判据</h4>
+            <p class="original-title" lang="en">Per-Sample or Not: A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection</p>
+            <p>ICLR 2027 在投 · 第一作者</p>
+          </article>
+          <article id="residual-memory" class="research-item">
+            <h4>面向工具调用型多模态智能体的残差经验记忆</h4>
+            <p class="original-title" lang="en">Residual Experience Memory for Tool-Using Multimodal Agents</p>
+            <p>AAAI 2027 在投 · 第一作者 · CCF-A</p>
+          </article>
+          <article id="ecra" class="research-item">
+            <h4>ECRA：通过排他性对比推理增强多模态思维链架构</h4>
+            <p class="original-title" lang="en">ECRA: Enhancing Multimodal CoT Architecture by Exclusionary Contrastive Reasoning</p>
+            <p>IEEE TIDC 在投 · 学生第一作者</p>
+          </article>
+        </details>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-title">
-        <div class="section-kicker"><span>03 / 研究与研发经历</span></div>
-        <h2 id="experience-title" class="section-title">将研究落到实际系统中。</h2>
-        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>腾讯 <span>· Agent 研发组实习生</span></h3><p>构建代码知识图谱与混合语义索引，支撑仓库级记忆建模；研究任务意图驱动的检索、证据链追踪、上下文压缩，以及从历史反馈中提炼经验与技能的递归自改进。</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>清醒异构 / Qubex <span>· 技术总监</span></h3><p>主导企业智能体系统的技术架构设计，重点负责分层记忆、权限感知检索、动态上下文注入与多角色协作。</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">研究助理</div><div><h3>浙江大学 <span>· 研究助理</span></h3><p>研究代码智能体的记忆与递归自改进，VIMA Group 多模态智能体与大模型研究组成员。</p></div></article>
-        <div class="project-grid"><article><span class="item-category">领域知识增强推理</span><h3>电网故障原因判别与诊断</h3><p>结合案例驱动 RAG、领域指令微调与判据约束推理，支持电网故障分析与诊断报告生成。</p></article><article><span class="item-category">智能体检索与推理</span><h3>招标文件自动检索与生成</h3><p>结合文档层级树、跨条款引用图谱、多跳检索与需求到响应的约束核验，处理复杂招标文档。</p></article></div>
+        <h2 id="experience-title" class="section-title">研究与研发经历</h2>
+        <article id="tencent" class="timeline-item">
+          <time class="timeline-date" datetime="2026">2026</time>
+          <div>
+            <h3>腾讯 <span>· 智能体研发组实习生</span></h3>
+            <p>面向研发场景构建代码知识图谱与混合语义索引，增量更新仓库级依赖与演化知识，支撑多任务记忆建模。</p>
+            <p>设计面向任务意图的记忆检索、证据链追踪和上下文压缩机制，利用递归自改进（RSI）从历史反馈中提炼可复用的经验与技能。</p>
+          </div>
+        </article>
+        <article id="qubex-role" class="timeline-item">
+          <time class="timeline-date" datetime="2026">2026</time>
+          <div>
+            <h3>清醒异构 <span>· 研发组技术总监</span></h3>
+            <p>主导 Qubex 整体技术架构设计与演进，负责分层记忆建模、权限感知检索和动态上下文注入等核心模块。</p>
+          </div>
+        </article>
+        <article id="zhejiang" class="timeline-item">
+          <span class="timeline-date">科研</span>
+          <div>
+            <h3>浙江大学 <span>· 研究助理</span></h3>
+            <p>在软件技术学院研究代码智能体的记忆与递归自改进，是 VIMA Group 多模态智能体与大模型研究组成员。</p>
+          </div>
+        </article>
+        <article id="casia" class="timeline-item">
+          <span class="timeline-date">科研</span>
+          <div>
+            <h3>中国科学院自动化研究所 <span>· 联合培养</span></h3>
+            <p>与北京 CASIA-MAIS-AJ 团队开展多模态模型后训练研究。</p>
+          </div>
+        </article>
       </section>
 
-      <section class="section" aria-labelledby="education-title">
-        <div class="section-kicker"><span>04 / 教育背景与专业技能</span></div>
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="section-title">项目经历</h2>
+        <div class="project-grid">
+          <article id="qubex">
+            <h3>Qubex · AI 企业智能组织</h3>
+            <time datetime="2026">2026</time>
+            <p>设计 MemoryQ 权限感知记忆架构，连接员工工作台与管理中枢，设置个人、团队和项目三级存储，通过基于角色的访问控制（RBAC）按需组装上下文。</p>
+            <p>构建多角色协同上下文编排与状态同步机制，保持长周期组织任务的一致性和可追溯性。</p>
+          </article>
+          <article id="power-grid">
+            <h3>电网故障原因判别与诊断</h3>
+            <p>解析电力录波的异构特征，搭建案例驱动 RAG 管线，将领域判据与思维链推理结合，实现 13 类典型故障的归因和诊断报告生成。</p>
+            <p>搭建基于 LoRA 的监督微调管线，通过领域判据约束和输出校验减少专业术语幻觉，提高故障归因的一致性。</p>
+          </article>
+          <article id="pinggao">
+            <h3>平高招标文件自动检索与生成系统</h3>
+            <p>构建由章节层级树和跨条款引用图谱组成的混合索引，通过智能体多跳检索召回跨页参数表及隐含约束。</p>
+            <p>构建需求到响应的约束核验闭环，提取硬性指标和废标条件，关联原文出处，检查漏项与冲突。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-title">
         <h2 id="education-title" class="section-title">教育背景</h2>
-        <div class="education-row"><div><h3>天津大学</h3><p>硕士 · 智能与模式识别</p></div><span>2025 — 至今</span></div>
-        <div class="education-row"><div><h3>中国矿业大学</h3><p>本科 · 人工智能</p></div><span>2021 — 2025</span></div>
-        <div class="skills"><p><strong>智能体系统</strong>记忆架构、上下文管理、任务编排、Agentic RAG 与递归自改进。</p><p><strong>模型训练</strong>多模态后训练、SFT / RFT、LoRA、ms-swift、verl。</p><p><strong>检索架构</strong>知识图谱、Neo4j、混合索引与权限感知检索。</p></div>
-        <div class="honors"><span class="item-category">部分荣誉</span><p>国家奖学金 · 2023–2024<br>第十八届“挑战杯”全国竞赛“揭榜挂帅”特等奖 · 2023<br>全国大学生嵌入式芯片与系统设计竞赛 FPGA 创新设计竞赛三等奖 · 2023</p></div>
+        <div class="education-row"><div><h3>天津大学</h3><p>硕士 · 智能与模式识别</p></div><span>2025.09—至今</span></div>
+        <div class="education-row"><div><h3>中国矿业大学</h3><p>本科 · 人工智能</p></div><span>2021.09—2025.06</span></div>
+        <div class="skills" id="skills">
+          <h3 class="group-title">专业技能</h3>
+          <p><strong>Agent Harness、记忆与 RSI</strong>会话与上下文管理、分层记忆建模、权限感知检索、经验与技能自演化和任务编排。</p>
+          <p><strong>大模型训练</strong>多模态后训练（ms-swift、verl、SFT / RFT）和 LoRA 领域微调。</p>
+          <p><strong>检索架构</strong>知识图谱（Neo4j）、混合语义索引和 Agentic RAG。</p>
+        </div>
+        <div class="honors" id="honors">
+          <h3 class="group-title">荣誉奖项</h3>
+          <ul>
+            <li>国家奖学金（教育部）、校优秀学生 · 2023–2024</li>
+            <li>第十八届“挑战杯”全国竞赛“揭榜挂帅”特等奖，《“画中有话，神形兼备”——会说话的照片》 · 2023</li>
+            <li>全国大学生嵌入式芯片与系统设计竞赛 FPGA 创新设计赛道三等奖（中国电子学会，全校 3 个，前 5%） · 2023</li>
+          </ul>
+        </div>
       </section>
 
-      <section id="contact" class="contact section" aria-labelledby="contact-title"><div class="section-kicker"><span>05 / 联系我</span></div><h2 id="contact-title">交流智能体研究与工程。</h2><p>欢迎交流多模态推理、智能体记忆、代码智能体，以及相关研究合作与研发机会。</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
+      <section id="contact" class="contact section" aria-labelledby="contact-title"><h2 id="contact-title">交流智能体研究与工程。</h2><p>欢迎交流多模态推理、智能体记忆、代码智能体，以及相关研究合作与研发机会。</p><a class="contact-email" href="mailto:gjiachen2023@126.com">gjiachen2023@126.com <span>↗</span></a></section>
     </div>
   </main>
-  <footer class="wrap site-footer"><span>© 2026 Jiachen Guo</span><span>研究、记忆与智能体系统。</span><a href="#main">返回顶部 ↑</a></footer>
+  <footer class="wrap site-footer"><span>© 2026 郭家辰</span><a href="#main">返回顶部 ↑</a></footer>
 </body>
 </html>
