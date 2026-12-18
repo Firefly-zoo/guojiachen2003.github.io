@@ -38,6 +38,7 @@
 <li>AI 合成图像检测</li>
 </ul></section><section id="news" class="home-section" aria-labelledby="news-heading"><h2 id="news-heading">动态</h2>
 <ul class="news-list">
+<li><time datetime="2026-12">2026.12</time> · <a href="#per-sample"><strong>Per-Sample or Not</strong></a> 获 <strong>ICLR 2027</strong> 录用。</li>
 <li>
 <time datetime="2026-09">2026.09</time> · <strong>LocalAgent</strong> 入选 <strong>NeurIPS 2026</strong> 主会海报。</li>
 <li>
@@ -45,6 +46,19 @@
 </ul></section><section id="research" class="home-section" aria-labelledby="research-heading"><h2 id="research-heading">论文</h2>
 <h3 class="publication-group">已录用论文</h3>
 <ol class="accepted-publications">
+<li id="per-sample" class="accepted-paper">
+<div class="publication-body">
+<div class="publication-title"><a href="https://openreview.net/forum?id=SffA8hXTiG">是否逐样本校正：AI 生成图像检测中测试时校正的粒度判据</a></div>
+<div lang="en" class="publication-meta">Per-Sample or Not: A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection</div>
+<div class="publication-meta"><span>ICLR 2027</span> · 第一作者</div>
+<div class="publication-actions"><a href="https://openreview.net/forum?id=SffA8hXTiG">OpenReview</a></div>
+<details class="research-details">
+<summary>方法与结果</summary>
+<p><strong>方法</strong> · FS-CTAA 在测试时为每张图像分别校正视觉特征。视觉骨干保持冻结，推理时无需目标域标签或梯度更新。</p>
+<p><strong>结果</strong> · 相比冻结基线，四种视觉骨干的宏平均 AUROC 提升了 1.67 至 3.49 个百分点。</p>
+</details>
+</div>
+</li>
 <li id="localagent" class="accepted-paper has-figure">
 <a class="publication-figure" href="assets/localagent-framework.png"><img src="assets/localagent-framework.png" width="1600" height="650" loading="lazy" alt="LocalAgent 框架：多模态大模型与局部外观、几何验证工具协作。"></a><div class="publication-body">
 <div class="publication-title"><a href="https://neurips.cc/virtual/2026/poster/149786">LocalAgent: 面向细粒度实例级一致性的协作式智能体验证</a></div>
@@ -138,11 +152,6 @@
 <div class="publication-title">MARS：面向仓库级程序修复的多证据自适应搜索</div>
 <div class="publication-meta">MARS: Multi-Evidence Adaptive Search for Repository-Level Program Repair</div>
 <div class="publication-meta">ICLR 2027 在投 · 腾讯合作项目 · 第一作者</div>
-</li>
-<li id="per-sample">
-<div class="publication-title">是否逐样本校正：AI 生成图像检测中测试时校正的粒度判据</div>
-<div class="publication-meta">Per-Sample or Not: A Granularity Criterion for Test-Time Correction in AI-Generated Image Detection</div>
-<div class="publication-meta">ICLR 2027 在投 · 第一作者</div>
 </li>
 <li id="residual-memory">
 <div class="publication-title">面向工具调用型多模态智能体的残差经验记忆</div>
